@@ -141,13 +141,13 @@ High Priority (Tier 1): 58 contacts | Medium Priority (Tier 2): 154 contacts
 === TIER 1: HIGH-PRIORITY DECISION MAKERS ===
 
 HAMILTON COUNTY GOVERNMENT - https://hamiltontn.gov
-Contact: Dr. James Johnson | Title: County Manager | Department: Administration
-Email: james.johnson@hamiltontn.gov | Phone: (423) 209-6500
+Contact: Dr. First Person | Title: County Manager | Department: Administration
+Email: first.last@example.gov | Phone: (555) 555-0100
 T-Mobile Focus: Enterprise Plans + Cost Optimization
 Sales Priority: Tier 1 | Confidence: High | Verified: 2024-01-15
 
-Contact: Michael Chen | Title: IT Director | Department: Information Technology
-Email: michael.chen@hamiltontn.gov | Phone: (423) 209-6550
+Contact: Second Person | Title: IT Director | Department: Information Technology
+Email: second.person@example.gov | Phone: (555) 555-0100
 T-Mobile Focus: 5G Infrastructure + Enterprise Solutions
 Sales Priority: Tier 1 | Confidence: High | Verified: 2024-01-15
 

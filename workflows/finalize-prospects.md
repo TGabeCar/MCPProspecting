@@ -237,8 +237,8 @@ echo "Complete contact records: $complete_contacts"
   "department": "Information Technology",
   "municipality": "City of Chattanooga",
   "municipality_size": "large",
-  "email": "john.smith@chattanooga.gov",
-  "phone": "(423) 643-7000",
+  "email": "first.last@example.gov",
+  "phone": "(555) 555-0100",
   "verification": {
     "confidence_score": 85,
     "verified_sources": ["official_website", "linkedin"],
